@@ -1,3 +1,3 @@
-# List of published plant pantranscriptomes
+# References
 
 
