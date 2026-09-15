@@ -1,5 +1,5 @@
 Welcome to the PlantGenomicsGuide wiki!
-| **No.** |           **Species**          | **Total entities* in the pangenomic dataset** |                    **Reference**                   |
+| **No.** |           **Species**          | **Total entities/* in the pangenomic dataset** |                    **Reference**                   |
 |:--------:|:------------------------------:|:---------------------------------------------:|:--------------------------------------------------:|
 | 1        | _Bryophyte spp._              |                      138                      |                [(Dong et al., 2025)]               |
 | 2        | _Marchantia polymorpha_        |                      133                      |              [(Beaulieu et al., 2025)]             |
