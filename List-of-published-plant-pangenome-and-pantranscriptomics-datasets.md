@@ -27,7 +27,7 @@ Welcome to the PlantGenomicsGuide wiki!
 | 24       | _Zea mays_                     |                       12                      |                [(Wang et al., 2023)]               |
 | 25       | _Zea mays_                     |                       56                      |                [(Yang et al., 2025)]               |
 | 26       | _Zea mays_                     |                       29                      |              [(Marcuzzo et al., 2026)]             |
-| 27       | _Hordeum vulgare_              |                       76                      | [(Jayakodi et al., 2024)][(Jayakodi et al., 2020)] |
+| 27       | _Hordeum vulgare_              |                       76                      | [(Jayakodi et al., 2024)]             [(Jayakodi et al., 2020)] |
 | 28       | _Hordeum vulgare_              |                       20                      |              [(Chapman et al., 2026)]              |
 | 29       | _Triticum aestivum_            |                       18                      |             [(Montenegro et al., 2017)]            |
 | 30       | _Triticum spp._                |                       15                      |             [(Walkowiak et al., 2020)]             |
