@@ -1,5 +1,6 @@
-Welcome to the PlantGenomicsGuide wiki!
-| **No.** |           **Species**          | **Total entities\* in the pangenomic dataset** |                         **Reference**                         |
+# List of published plant pangenome sequences
+\* Entities refer to the biological units represented in the pangenome, such as species, accessions, cultivars, lines, genotypes, or combinations thereof. 
+| **No.** |           **Species**          | **Total number of entities\* in the pangenome sequence** |                         **Reference**                         |
 |:-------:|:------------------------------:|:----------------------------------------------:|:-------------------------------------------------------------:|
 | 1       | _Bryophyte spp._               |                       138                      |                   [(Dong et al., 2025)](#1)                   |
 | 2       | _Marchantia polymorpha_        |                       133                      |                 [(Beaulieu et al., 2025)](#2)                 |
@@ -40,25 +41,25 @@ Welcome to the PlantGenomicsGuide wiki!
 | 37      | _Panicum miliaceum_            |                       32                       |                   [(Chen et al., 2023)](#38)                  |
 | 38      | _Sorghum bicolor_              |                       176                      |                 [(Ruperao et al., 2021)](#39)                 |
 | 39      | _Sorghum spp._                 |                       16                       |                   [(Tao et al., 2021)](#40)                   |
-| 40      | _Saccharum spp._               |                        9                       |                   [(Huang et al., 2026)](#7)                  |
-| 41      | _Papaver somniferum_           |                       10                       |                    [(Li et al., 2020)](#7)                    |
-| 42      | _Vitis spp._                   |                        9                       |                              (#7)                             |
-| 43      | _Vitis spp._                   |                       29                       |                              (#7)                             |
-| 44      | _Vitis spp._                   |                       71                       |                              (#7)                             |
-| 45      | _Cajanus cajan_                |                       89                       |                   [(Zhao et al., 2020)](#7)                   |
-| 46      | _Glycine soja_                 |                        7                       |                    [(Li et al., 2014)](#7)                    |
-| 47      | _Glycine spp._                 |                       27                       |                    [(Liu et al., 2020)](#7)                   |
-| 48      | _Glycine spp._                 |                      1110                      |                   [(Bayer et al., 2022)](#7)                  |
-| 49      | _Glycine max_                  |                       204                      |                [(Torkamaneh et al., 2021)](#7)                |
-| 50      | _Glycine spp._                 |                       26                       |                    [(Zhuang et al., 2022)]                    |
-| 51      | _Cicer spp._                   |                      3366                      |                   [(Varshney et al., 2021)]                   |
-| 52      | _Cicer spp._                   |                        8                       |                     [(Khan et al., 2024)]                     |
-| 53      | _Vigna radiata_                |                       217                      |                      [(Liu et al., 2022)]                     |
-| 54      | _Phaseolus vulgaris_           |                       344                      |                  [(Cortinovis et al., 2024)]                  |
-| 55      | _Phaseolus vulgaris_           |                       683                      |                     [(Wang et al., 2025)]                     |
-| 56      | _Lupinus albus_                |                       39                       |                                                               |
-| 57      | _Lupinus angustifolius_        |                       55                       |                                                               |
-| 58      | _Medicago truncatula_          |                       15                       |                                                               |
+| 40      | _Saccharum spp._               |                        9                       |                  [(Huang et al., 2026)](#41)                  |
+| 41      | _Papaver somniferum_           |                       10                       |                    [(Li et al., 2020)](#42)                   |
+| 42      | _Vitis spp._                   |                        9                       |                             (#43)                             |
+| 43      | _Vitis spp._                   |                       29                       |                             (#44)                             |
+| 44      | _Vitis spp._                   |                       71                       |                             (#45)                             |
+| 45      | _Cajanus cajan_                |                       89                       |                   [(Zhao et al., 2020)](#46)                  |
+| 46      | _Glycine soja_                 |                        7                       |                    [(Li et al., 2014)](#47)                   |
+| 47      | _Glycine spp._                 |                       27                       |                   [(Liu et al., 2020)](#48)                   |
+| 48      | _Glycine spp._                 |                      1110                      |                  [(Bayer et al., 2022)](#49)                  |
+| 49      | _Glycine max_                  |                       204                      |                [(Torkamaneh et al., 2021)](#50)               |
+| 50      | _Glycine spp._                 |                       26                       |                  [(Zhuang et al., 2022)](#51)                 |
+| 51      | _Cicer spp._                   |                      3366                      |                 [(Varshney et al., 2021)](#52)                |
+| 52      | _Cicer spp._                   |                        8                       |                   [(Khan et al., 2024)](#53)                  |
+| 53      | _Vigna radiata_                |                       217                      |                   [(Liu et al., 2022)](#54)                   |
+| 54      | _Phaseolus vulgaris_           |                       344                      |                [(Cortinovis et al., 2024)](#55)               |
+| 55      | _Phaseolus vulgaris_           |                       683                      |                   [(Wang et al., 2025)](#56)                  |
+| 56      | _Lupinus albus_                |                       39                       |                             (#57)                             |
+| 57      | _Lupinus angustifolius_        |                       55                       |                             (#58)                             |
+| 58      | _Medicago truncatula_          |                       15                       |                             (#59)                             |
 | 59      | _Arachis spp._                 |                        8                       |                                                               |
 | 60      | _Pisum spp._                   |                       118                      |                                                               |
 | 61      | _Malus spp._                   |                       12                       |                                                               |
@@ -108,3 +109,11 @@ Welcome to the PlantGenomicsGuide wiki!
 | 105     | _Helianthus spp._              |                       493                      |                                                               |
 | 106     | _Lactuca spp._                 |                       474                      |                                                               |
 | 107     | _Lactuca spp._                 |                       12                       |                                                               |
+
+# List of published plant pantranscriptomes
+
+# References
+<a id="1"></a>
+**Dong, S., Wang, S., Li, L., et al.** (2025) Bryophytes hold a larger gene family space than vascular plants. Nat Genet, 57, 2562–2569.
+
+
