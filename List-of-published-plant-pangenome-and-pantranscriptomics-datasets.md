@@ -1,7 +1,7 @@
 Welcome to the PlantGenomicsGuide wiki!
 | **No.** |           **Species**          | **Total entities* in the pangenomic dataset** |                    **Reference**                   |
 |:--------:|:------------------------------:|:---------------------------------------------:|:--------------------------------------------------:|
-| 1        | _Bryophyte spp. _              |                      138                      |                [(Dong et al., 2025)]               |
+| 1        | _Bryophyte spp._              |                      138                      |                [(Dong et al., 2025)]               |
 | 2        | _Marchantia polymorpha_        |                      133                      |              [(Beaulieu et al., 2025)]             |
 | 3        | _Amborella trichopoda_         |                       10                      |                 [(Hu et al., 2022)]                |
 | 4        | _Dendrobium spp._              |                       17                      |                 [(Li et al., 2025)]                |
@@ -13,7 +13,7 @@ Welcome to the PlantGenomicsGuide wiki!
 | 10       | _Oryza spp._                   |                       66                      |                [(Zhao et al., 2018)]               |
 | 11       | _Oryza sativa_                 |                       33                      |                [(Qin et al., 2021)]                |
 | 12       | _Oryza sativa subsp. japonica_ |                      239                      |                [(Liu et al., 2021)]                |
-| 13       | _Oryza spp. _                  |                      111                      |               [(Zhang et al., 2022)]               |
+| 13       | _Oryza spp._                  |                      111                      |               [(Zhang et al., 2022)]               |
 | 14       | _Oryza spp._                   |                      251                      |               [(Shang et al., 2022)]               |
 | 15       | _Oryza sativa_                 |                       60                      |            [(Woldegiorgis et al., 2022)]           |
 | 16       | _Oryza spp._                   |                       73                      |                [(Zhou et al., 2023)]               |
@@ -104,7 +104,7 @@ Welcome to the PlantGenomicsGuide wiki!
 | 101      | _Solanum lycopersicum_         |                      100                      |                                                    |
 | 102      | _Solanum lycopersicum_         |                      838                      |                                                    |
 | 103      | _Sesamum indicum_              |                       5                       |                                                    |
-| 104      | _Sesamum spp. _                |                       7                       |                                                    |
-| 105      | _Helianthus spp. _             |                      493                      |                                                    |
+| 104      | _Sesamum spp._                |                       7                       |                                                    |
+| 105      | _Helianthus spp._             |                      493                      |                                                    |
 | 106      | _Lactuca spp._                 |                      474                      |                                                    |
 | 107      | _Lactuca spp._                 |                       12                      |                                                    |
