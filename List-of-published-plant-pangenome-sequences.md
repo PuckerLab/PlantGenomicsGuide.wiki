@@ -109,3 +109,6 @@
 | 106     | _Lactuca spp._                 |                       474                      |                                                               |
 | 107     | _Lactuca spp._                 |                       12                       |                                                               |
 
+# References
+<a id="1"></a>
+**Dong, S., Wang, S., Li, L., et al.** (2025) Bryophytes hold a larger gene family space than vascular plants. Nat Genet, 57, 2562–2569.
