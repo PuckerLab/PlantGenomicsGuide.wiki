@@ -35,7 +35,7 @@ Welcome to the PlantGenomicsGuide wiki!
 | 32       | _Setaria viridis_              |                      382                      |               [(Mamidi et al., 2020)]              |
 | 33       | _Setaria spp._                 |                      110                      |                 [(He et al., 2023)]                |
 | 34       | _Brachypodium distachyon_      |                       54                      |               [(Gordon et al., 2017)]              |
-| 35       | _Avena spp. _                  |                       33                      |                [(Avni et al., 2026)]               |
+| 35       | _Avena spp._                  |                       33                      |                [(Avni et al., 2026)]               |
 | 36       | _Cenchrus americanus_          |                       10                      |                [(Yan et al., 2023)]                |
 | 37       | _Panicum miliaceum_            |                       32                      |                [(Chen et al., 2023)]               |
 | 38       | _Sorghum bicolor_              |                      176                      |              [(Ruperao et al., 2021)]              |
@@ -60,9 +60,9 @@ Welcome to the PlantGenomicsGuide wiki!
 | 57       | _Lupinus angustifolius_        |                       55                      |                                                    |
 | 58       | _Medicago truncatula_          |                       15                      |                                                    |
 | 59       | _Arachis spp._                 |                       8                       |                                                    |
-| 60       | _Pisum spp. _                  |                      118                      |                                                    |
+| 60       | _Pisum spp._                  |                      118                      |                                                    |
 | 61       | _Malus spp._                   |                       12                      |                                                    |
-| 62       | _Juglans section Rhysocaryon _ |                       75                      |                                                    |
+| 62       | _Juglans section Rhysocaryon_ |                       75                      |                                                    |
 | 63       | _Cucumis melo_                 |                      297                      |                                                    |
 | 64       | _Cucumis sativus_              |                       12                      |                                                    |
 | 65       | _Citrullus spp._               |                      547                      |                                                    |
