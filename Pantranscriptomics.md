@@ -1,4 +1,4 @@
-\* Entities refer to the biological units represented in the pangenome, such as species, accessions, cultivars, lines, genotypes, or combinations thereof.
+\* Entities refer to the biological units represented in the assembled pantranscriptome, such as species, accessions, cultivars, lines, genotypes, or combinations thereof.
 
 | **No.** |          **Species**          | **Total entities\* in the pantranscriptome dataset** |               **Reference**              |
 |:-------:|:-----------------------------:|:---------------------------------------------------:|:----------------------------------------:|
