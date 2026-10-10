@@ -2,8 +2,9 @@ We attempt to maintain a comprehensive catalogue of published plant pangenome an
 
 This catalogue is regularly updated every 3 months as new studies are published.
 
-Latest update: 2026-10-10
-Creation of collection: 2026-09-16
+# Updates:
+- 2026-10-10 (latest update)
+- 2026-09-16 (creation of collection)
 
 # Related Publication
-Elucidating and exploring specialised plant metabolism through a pangenomic and pantranscriptomic lens. ##
+Elucidating and exploring specialised plant metabolism through a pangenomic and pantranscriptomic lens. doi: 10.1111/tpj.71173.
